@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "144212948061",
+    "project_id": "abandoned-vehicles-a8c75",
+    "storage_bucket": "abandoned-vehicles-a8c75.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144212948061:android:ddea54c144b2c4fa87c9b4",
+        "android_client_info": {
+          "package_name": "com.example.abandoned_vehicles_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfCumKmBDS-AcbzN1DWV1doCWav8whIGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
