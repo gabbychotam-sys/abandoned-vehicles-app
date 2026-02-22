@@ -8,9 +8,9 @@ import '../services/cases_service.dart';
 import '../services/auth_service.dart';
 import '../services/cloudinary_service.dart';
 import '../theme/app_theme.dart';
-
 class NewCaseScreen extends StatefulWidget {
-  const NewCaseScreen({super.key});
+  final String vehicleType;
+  const NewCaseScreen({super.key, this.vehicleType = 'abandoned'});
   @override
   State<NewCaseScreen> createState() => _NewCaseScreenState();
 }
@@ -27,18 +27,22 @@ class _NewCaseScreenState extends State<NewCaseScreen> {
   final _kibbutzController = TextEditingController();
   final _ownerNameController = TextEditingController();
   Position? _position;
-  String _type = 'abandoned';
-  bool _loading = false;
+
+  late String _type;
+
+
+
+  List<String> _photoUrls = [];
+  List<dynamic> _photoBytes = [];
   bool _gettingLocation = false;
   bool _uploadingPhoto = false;
-  List<Uint8List> _photoBytes = [];
-  List<String> _photoUrls = [];
+  bool _loading = false;
 
-  @override
-  void initState() {
-    super.initState();
-    _getLocation();
-  }
+  void initState() { super.initState(); _type = widget.vehicleType; }
+
+
+
+
 
   Future<void> _getLocation() async {
     setState(() => _gettingLocation = true);
